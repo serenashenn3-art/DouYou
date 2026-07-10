@@ -1,4 +1,4 @@
-# Douban Archive
+# DouYou Archive
 
 > 通过 Kimi WebBridge 自动化抓取并归档豆瓣个人主页的全部书影音内容、日记、评论、广播等。
 > 支持全量抓取、断点续传、分类指定。输出结构化 JSON + Markdown。
